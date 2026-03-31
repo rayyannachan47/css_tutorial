@@ -1,0 +1,41 @@
+#box1{
+    background-color: red;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 1s;
+    width: 100px;
+    height: 100px;
+}
+
+#box1:hover{
+    width: 200px;
+    height: 200px;
+    color:white;
+}
+
+#box2{
+    background-color: green;
+    transition: all 3s ease-in-out 1s;
+    width: 100px;
+    height: 100px;
+}
+
+#box2:hover{
+    width: 200px;
+    height: 200px;
+    color:white;
+}
+
+#box3{
+    background-color: blue;
+    transition: width 2s ease-in-out 1s;
+    width: 100px;
+    height: 100px;
+}
+
+#box3:hover{
+    width: 200px;
+    height: 200px;
+    color:white;
+}

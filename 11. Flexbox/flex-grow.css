@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+}
+
+#container{
+    border: 2px solid black;
+    width: 800px;
+    height: 200px;
+    display: flex;
+    flex-direction: row;  /* By Default */
+}
+
+div{
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+#div1{
+    background-color: green;
+    flex-grow: 2;
+}
+
+#div2{
+    background-color: rgb(123, 16, 223);
+    flex-grow: 0.5;
+}
+
+#div3{
+    background-color: rgb(255, 0, 0);
+}
+
+#div4{
+    background-color: rgb(0, 255, 0);
+    flex-grow: 0.1;
+}
+
+#div5{
+    background-color: rgb(0, 0, 255);
+}

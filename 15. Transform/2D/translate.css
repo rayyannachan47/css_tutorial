@@ -1,0 +1,64 @@
+div {
+    color: white;
+    width: 100px;
+    height: 100px;
+    margin-top: 50px;
+    margin-left: 50px;
+    transition: all 3s ease-in-out 1s;
+}
+
+#box1 {
+    background-color: red;
+}
+
+#box1:hover {
+    transform: translate(50px, 50px);
+}
+
+#box2 {
+    background-color: green;
+}
+
+#box2:hover {
+    translate: 50px 50px;
+}
+
+#box3 {
+    background-color: blue;
+}
+
+#box3:hover {
+    transform: translateX(20px);
+}
+
+#box4 {
+    background-color: rgb(246, 173, 17);
+}
+
+#box4:hover {
+    transform: translateY(20px);
+}
+
+#box5 {
+    background-color: rgb(238, 12, 122);
+}
+
+#box5:hover {
+    transform: translateX(-20px);
+}
+
+#box6 {
+    background-color: black;
+}
+
+#box6:hover {
+    transform: translateY(-20px);
+}
+
+#box7 {
+    background-color: rgb(0, 255, 255);
+}
+
+#box7:hover {
+    transform: translate(-20px, -20px);
+}

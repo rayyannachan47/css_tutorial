@@ -1,0 +1,80 @@
+body{
+    text-align: center;
+}
+
+#container{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: row;  /* By Default */
+    align-content: flex-start;
+}
+
+#container2{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: row; 
+    align-content: center;
+}
+
+#container3{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: row; 
+    align-content: space-between;
+}
+
+#container4{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: row; 
+    align-content: space-around;
+}
+
+#container5{
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: row; 
+    align-content: stretch; /* By Default */
+}
+
+div{
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+#div1{
+    background-color: green;
+    align-self: flex-end;
+}
+
+#div2{
+    background-color: rgb(123, 16, 223);
+    align-self: flex-start;
+}
+
+#div3{
+    background-color: rgb(255, 0, 0);
+    align-self: center;
+}
+
+#div4{
+    background-color: rgb(0, 255, 0);
+    align-self: stretch;   /* Fill cross-axis */
+}
+
+#div5{
+    background-color: rgb(0, 0, 255);
+    align-self: baseline; /* Align text baseline */
+}

@@ -1,0 +1,14 @@
+#div1, #div2, #div3, #div4, #div5, #div6{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;
+    display: inline-block;
+}
+
+#div2{
+    visibility: hidden;
+}
+   
+#div5{
+    display: none;
+}

@@ -1,0 +1,22 @@
+#div1{
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+    border: 2px solid red;
+}
+
+#div2{
+    margin: 10px 20px 30px 40px;
+    border: 2px solid red;
+}
+
+#div3{
+    margin: 10px 20px;  /* top-bottom same left-right same */
+    border: 2px solid red;
+}
+
+#div4{
+    margin: 10px;  /* All sides same */
+    border: 2px solid red;
+}

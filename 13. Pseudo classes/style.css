@@ -1,0 +1,33 @@
+#box1::first-line{
+    background-color: red;
+}
+
+#box2::first-letter{
+    color: red;
+    font-size: 30px;
+}
+
+#box3::selection{
+    background-color: red;
+}
+
+#box4::after{
+    content: " Testing";
+    color: red;
+}
+
+a:visited{
+    background-color: green;
+}
+
+a:active{
+    background-color: red;
+}
+
+a:hover{
+    background-color: blue;
+}
+
+a:focus{
+    background-color: yellow;
+}

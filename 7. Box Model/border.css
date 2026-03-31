@@ -1,0 +1,36 @@
+#div1 {
+  border: 2px solid red;
+}
+
+#div2 {
+  border-width: 2px;
+  border-style: solid;
+  border-color: red;
+}
+
+#div3 {
+  border-width: 2px;
+  border-style: dashed;
+  border-color: rgb(92, 30, 236);
+}
+
+#div4 {
+  border-width: 2px;
+  border-style: dotted;
+  border-color: rgb(31, 221, 148);
+}
+
+#div5 {
+  border-radius: 20px;
+  border-style: dashed;
+  border-color: rgb(163, 248, 17);
+  width: 100px;
+}
+
+#div6 {
+  border-radius: 50%;
+  border-style: dashed;
+  border-color: rgb(9, 27, 218);
+  width: 200px;
+  height: 200px;
+}

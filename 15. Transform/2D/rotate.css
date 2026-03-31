@@ -1,0 +1,34 @@
+div {
+    color: white;
+    width: 100px;
+    height: 100px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+#box1 {
+    background-color: red;
+    transform: rotate(45deg);
+}
+
+#box2 {
+    background-color: green;
+    rotate: 180deg;
+}
+
+#box3 {
+    background-color: blue;
+    rotate: X 180deg;
+    /* 90deg won't be visible */
+}
+
+#box4 {
+    background-color: rgb(246, 173, 17);
+    rotate: Y 180deg;
+    /* 90deg won't be visible */
+}
+
+#box5 {
+    background-color: black;
+    rotate: Z 90deg;
+}

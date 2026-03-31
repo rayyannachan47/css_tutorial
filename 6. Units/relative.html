@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Unit</title>
+    <style>
+        /* base font size */
+        html {
+            font-size: 16px;
+        }
+
+        .percent {
+            width: 50%;
+            background: lightblue;
+        }
+
+        .em {
+            font-size: 2em;
+            /* 2 × parent font size */
+        }
+
+        .rem {
+            font-size: 2rem;
+            /* 2 × root font size */
+        }
+
+        .vw {
+            font-size: 5vw;
+            /* 5% of viewport width */
+        }
+
+        .vh {
+            height: 20vh;
+            /* 20% of viewport height */
+            background: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="width: 400px; border: 2px solid black;">
+        <p class="percent">Width is 50% of parent</p>
+        <p class="em">Font size using em</p>
+        <p class="rem">Font size using rem</p>
+        <p class="vw">Font size using vw</p>
+    </div>
+
+    <div class="vh">Height using vh</div>
+
+</body>
+
+</html>

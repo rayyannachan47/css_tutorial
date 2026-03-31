@@ -1,0 +1,28 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+   
+.navbar{
+    background-color: #0f1111;
+    height: 60px;
+    border: 8px solid #f08804;
+}
+
+a{
+    text-decoration: none;
+    margin-right: 200px;
+}
+
+button{
+    background-color: #f08804;
+}
+
+#logo{
+    font-size: 25px;
+    color: #f08804;
+}
+
+h1{
+    color: black;
+}

@@ -1,0 +1,64 @@
+div {
+    color: white;
+    width: 100px;
+    height: 100px;
+    margin-top: 50px;
+    margin-left: 50px;
+    transition: all 3s ease-in-out 1s;
+}
+
+#box1 {
+    background-color: red;
+}
+
+#box1:hover {
+    transform: skew(45deg);
+}
+
+#box2 {
+    background-color: green;
+}
+
+#box2:hover {
+    transform: skewX(45deg);
+}
+
+#box3 {
+    background-color: blue;
+}
+
+#box3:hover {
+    transform: skewY(45deg);
+}
+
+#box4 {
+    background-color: rgb(246, 173, 17);
+}
+
+#box4:hover {
+    transform: skew(45deg, 45deg);
+}
+
+#box5 {
+    background-color: rgb(238, 12, 122);
+}
+
+#box5:hover {
+    transform: skewX(45deg) skewY(45deg);
+}
+
+#box6 {
+    background-color: black;
+}   
+
+#box6:hover {
+    transform: skew(45deg) skewX(45deg) skewY(45deg);
+}
+
+#box7 {
+    background-color: rgb(246, 173, 17);
+}
+
+#box7:hover {
+    transform: skew(45deg) skewX(45deg) skewY(45deg) rotate(45deg);
+}

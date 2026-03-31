@@ -1,0 +1,46 @@
+div {
+    display: inline-block;
+    color: white;
+    width: 100px;
+    height: 100px;
+}
+
+#box1 {
+    background-color: red;
+}
+
+#box2 {
+    background-color: green;
+}
+
+#box3 {
+    background-color: blue;
+}
+
+#box4 {
+    background-color: rgb(246, 173, 17);
+}
+
+#box5 {
+    background-color: black;
+}
+
+#box6 {
+    background-color: rgb(238, 12, 122);
+}
+
+@media (max-width: 600px) {
+    #box1 {
+        background-color: rgb(29, 1, 1);
+        width: 400px;
+        height: 400px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1000px) {
+    #box2 {
+        background-color: rgb(29, 1, 1);
+        width: 400px;
+        height: 400px;
+    }
+}

@@ -1,0 +1,22 @@
+div{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    display: inline-block;
+}
+
+#div1{
+    position: absolute;
+    left: 50px;
+    top: 50px;
+}
+
+#div2{
+    position: absolute;
+    z-index: -1;
+}
+
+#div4{
+    position: absolute;
+    z-index: 2;
+}

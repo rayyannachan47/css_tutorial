@@ -1,0 +1,65 @@
+#div1{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+}
+
+#div2{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#div3{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#div4{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+    background-repeat: no-repeat;
+    background-size: 100px 100px;
+}
+
+#div5{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+    background-repeat: no-repeat;
+    background-size: 100px 100px;
+    background-position: center;
+}
+
+#div6{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+    background-repeat: no-repeat;
+    background-size: 100px 100px;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#div7{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    background-image: url('Navbar.png');
+    background-repeat: no-repeat;
+    background-size: 100px 100px;
+    background-position: center;
+    background-attachment: scroll;
+}

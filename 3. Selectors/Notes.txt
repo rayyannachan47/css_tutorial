@@ -1,0 +1,1 @@
+1. The term "cascading" refers to the process by which CSS rules are applied based on their order and specificity. If you link multiple external stylesheets, the one that appears last in the HTML <link> tag takes precedence over the others (if selectors have the same specificity).

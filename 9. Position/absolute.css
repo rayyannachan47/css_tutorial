@@ -1,0 +1,12 @@
+div{
+    padding: 20px;
+    border: 2px solid red;
+    background-color: green;    
+    display: inline-block;
+}
+
+#div1{
+    position: absolute;
+    left: 50px;
+    top: 0;
+}

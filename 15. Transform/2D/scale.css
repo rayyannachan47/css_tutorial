@@ -1,0 +1,46 @@
+div {
+    color: white;
+    width: 100px;
+    height: 100px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+#box1 {
+    background-color: red;
+    transform: scale(2);
+}
+
+#box2 {
+    background-color: green;
+    scale: 0.5;
+}
+
+#box3 {
+    background-color: blue;
+    scale: 2 1;  /* 2 1 is same as scale(2,1) */
+}
+
+#box4 {
+    background-color: rgb(246, 173, 17);
+    scale: 1 2;  /* 1 2 is same as scale(1,2) */
+}
+
+#box5 {
+    background-color: rgb(238, 12, 122);
+    transform: scaleX(2);  /* The scaleX() function increases or decreases the width of an element. */
+}
+
+#box6 {
+    background-color: rgb(200, 240, 40);
+    transform: scaleY(2);  /* The scaleY() function increases or decreases the height of an element. */
+}
+
+#box7 {
+    background-color: rgb(27, 248, 145);
+    transition: all 3s ease-in-out 1s;
+}
+
+#box7:hover {
+    transform: scale(2, 2);  /* The scale() function increases or decreases the width and height of an element. */
+}
