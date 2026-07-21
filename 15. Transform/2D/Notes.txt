@@ -1,0 +1,24 @@
+=> Definition
+
+The CSS transform property applies a 2D or 3D transformation to an element. This property allows you to rotate, scale, move, and skew elements.
+
+=> Centre a div using translate
+
+<div class="parent">
+    <div class="child">Centered</div>
+</div>
+
+.parent {
+    position: relative;
+    height: 100vh;
+}
+
+.child {
+    width: 200px;
+    height: 100px;
+    background: lightblue;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

@@ -31,3 +31,44 @@ a:hover{
 a:focus{
     background-color: yellow;
 }
+
+a.highlight:hover {
+  color: #ff0000;
+  font-size: 22px;
+} 
+
+input:checked + label {
+  color: green;
+  font-weight: bold;
+}
+
+li:first-child {
+  color: red;
+}
+
+li:last-child {
+  color: blue;
+}
+
+li:nth-child(2) {
+  color: green;
+}
+
+/* 
+
+Even items
+li:nth-child(even) {
+  background: #f0f0f0;
+}
+
+Odd items
+li:nth-child(odd) {
+  background: lightyellow;
+}
+
+Every third item
+li:nth-child(3n) {
+  color: purple;
+} 
+
+*/
