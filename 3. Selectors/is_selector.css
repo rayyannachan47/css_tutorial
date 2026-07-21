@@ -1,0 +1,63 @@
+/* Example 1 */
+
+/*
+
+Old Method
+
+h2,
+h3 {
+  color: blue;
+} 
+  
+*/
+
+:is(h2, h3) {
+  color: blue;
+}
+
+/* Example 2 */
+
+.card :is(h4, p, a) {
+  margin-bottom: 20px;
+}
+
+/* Example 3 */
+
+/* 
+
+Old Method
+
+header h1,
+main h1,
+footer h1,
+header h2,
+main h2,
+footer h2 {
+  color: navy;
+} 
+  
+*/
+
+:is(header, main, footer) :is(h1, h2) {
+  color: navy;
+}
+
+/* Example 4 */
+
+/* 
+
+Old Method
+
+.btn-primary,
+.btn-secondary,
+.btn-danger {
+  padding: 10px;
+  border-radius: 5px;
+}
+  
+*/
+
+:is(.btn-primary, .btn-secondary, .btn-danger) {
+  padding: 10px;
+  border-radius: 5px;
+}

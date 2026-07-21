@@ -1,0 +1,11 @@
+The CSS box model is essentially a box that wraps around every HTML element.
+The CSS Box Model is the way browsers calculate the size and spacing of every HTML element. 
+Every box consists of four parts: content, padding, borders and margins.
+1. Content
+The content is the actual text, image, or other data inside the element.
+2. Padding
+Padding is the space between the content and the border. It increases the element's size and creates breathing room around the content.
+3. Border
+The border surrounds the content and padding.
+4. Margin
+Margin is the space outside the border. It separates the element from other elements.

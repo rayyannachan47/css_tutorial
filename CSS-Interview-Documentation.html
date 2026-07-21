@@ -1,0 +1,1266 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CSS Interview Questions</title>
+  <style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#eef4ff,#fff)}header{position:sticky;top:0;z-index:99;background:#1e3a8a;color:#fff;padding:22px;box-shadow:0 4px 15px rgba(0,0,0,.2)}header h1{margin:0}header p{margin:8px 0 0}.wrap{max-width:1200px;margin:auto;padding:20px}#s{width:100%;padding:14px;border-radius:10px;border:1px solid #ccc}.btns{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}button{background:#2563eb;color:#fff;border:0;padding:12px 18px;border-radius:10px;cursor:pointer;font-weight:bold}details{background:#fff;border-radius:14px;margin:14px 0;box-shadow:0 6px 18px rgba(0,0,0,.08)}summary{padding:18px;font-weight:bold;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}.c{padding:0 18px 18px}pre{background:#111827;color:#f3f4f6;padding:18px;border-radius:10px;white-space:pre-wrap;overflow:auto}@media(max-width:768px){button{flex:1}summary{font-size:15px}}</style>
+</head>
+
+<body>
+  <header>
+    <h1>🎨 CSS Interview Questions & Answers</h1>
+  </header>
+  <div class="wrap"><input id="s" placeholder="Search...">
+    <div class="btns"><button onclick="document.querySelectorAll('details').forEach(d=>d.open=true)">Expand
+        All</button><button onclick="document.querySelectorAll('details').forEach(d=>d.open=false)">Collapse
+        All</button></div>
+    <details>
+      <summary>1. What is the CSS box model? How does box-sizing: border-box change it?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+The CSS box model explains how the browser calculates the size and spacing of elements. Every element consists of content, padding, border, and margin. By default, width and height apply only to the content area, which can cause layout issues. To avoid this, we commonly use box-sizing: border-box so padding and border are included within the defined width and height, making layouts predictable.
+
+Example:
+
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 10px solid black;
+  box-sizing: border-box;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>2. Difference between class, id, and attribute selectors?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Classes are reusable and ideal for styling multiple elements. IDs are unique and have higher specificity, which often causes maintenance issues, so they’re generally avoided in CSS. Attribute selectors are useful when styling elements based on state or attributes like disabled or aria values.
+
+Example:
+
+.btn { background: blue; }
+#submitBtn { background: red; }
+input[disabled] { opacity: 0.5; }</pre>
+      </div>
+    </details>
+    <details>
+      <summary>3. Explain specificity. Order of priority?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Specificity decides which CSS rule is applied when multiple rules target the same element. The order is inline styles, IDs, classes/attributes, and elements. If specificity is equal, the last declared rule wins. Good CSS architecture avoids high specificity to prevent override issues.
+
+Example:
+
+p { color: black; }
+.text { color: green; }
+#title { color: red; } 
+
+Specificity Priority (Highest → Lowest)
+
+!important
+    ↓
+Inline CSS
+    ↓
+ID Selector
+    ↓
+Class / Attribute / Pseudo-class
+    ↓
+Element Selector
+    ↓
+Universal Selector (*)</pre>
+      </div>
+    </details>
+    <details>
+      <summary>4. Difference between display: none and visibility: hidden?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+display: none removes the element completely from the document flow, so it takes no space. visibility: hidden hides the element visually but keeps its space in the layout. This distinction is important for layout behavior and accessibility.
+
+Example:
+
+.hidden { display: none; }
+.invisible { visibility: hidden; }</pre>
+      </div>
+    </details>
+    <details>
+      <summary>5. Inline vs Inline-block vs Block</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Inline elements flow with text and don’t accept width or height. Block elements start on a new line and take full width. Inline-block behaves like inline but supports width, height, padding, and margin.
+
+Example:
+
+span { display: inline; }
+button { display: inline-block; width: 120px; }
+div { display: block; }</pre>
+      </div>
+    </details>
+    <details>
+      <summary>6. What is inheritance in CSS?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Inheritance allows child elements to automatically receive certain styles like color and font from their parent. Layout and box-model properties do not inherit. Understanding inheritance helps reduce redundant CSS.
+
+Example:
+
+.parent {
+  color: red;
+}
+.child {
+  font-size: 16px;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>7. How does z-index work? When does it fail?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+z-index controls the stacking order of positioned elements. It only works on elements with position relative, absolute, fixed, or sticky. It also works within stacking contexts, meaning child elements cannot overlap outside their parent’s stacking order.
+
+Example:
+
+.modal {
+  position: fixed;
+  z-index: 1000;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>8. Difference between em, rem, %, vw, vh?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+em is relative to the parent font size and font size of element itself in case of width. rem is relative to the root element font size and is more predictable. Percentages depend on parent dimensions, while vw and vh depend on viewport/screen size.
+
+Example:
+
+body { font-size: 16px; }
+h1 { font-size: 2rem; }
+.section { width: 50vw; }</pre>
+      </div>
+    </details>
+    <details>
+      <summary>9. !important — when (if ever) should it be used?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+!important overrides all other rules regardless of specificity. It should generally be avoided because it breaks CSS flow and maintainability. It’s acceptable when overriding third-party or legacy styles.
+
+Example:
+
+.text {
+  color: red !important;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>10. How does overflow work?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+The overflow property controls how content behaves when it exceeds the container size. Using overflow incorrectly can affect scrolling, accessibility, and sticky positioning.
+
+Example:
+
+.box {
+  overflow: auto;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>11. Difference between Flexbox and Grid — when do you use each? When should Grid be preferred?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Flexbox is designed for one-dimensional layouts, either row or column. Grid handles two-dimensional layouts with rows and columns together. In real projects, Grid is used for page layouts and Flexbox inside components.
+
+Example:
+
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+Prefer Grid over Flexbox when:
+
+The layout requires both rows and columns.
+You&#x27;re building entire page layouts (header, sidebar, content, footer).
+You need precise control over item placement.
+Elements need to span multiple rows or columns.
+You&#x27;re creating responsive card grids, galleries, or dashboards.
+
+Prefer Flexbox when:
+
+Items are arranged in a single row or a single column.
+Building navigation bars, menus, toolbars, or forms.
+You need to align, center, or distribute space among items.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>12. Explain flex-grow, flex-shrink, flex-basis?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+These properties control how flex items size themselves. flex-basis sets the initial size, flex-grow defines how extra space is distributed, and flex-shrink controls shrinking when space is limited.
+
+Example:
+
+.item {
+  flex: 1 1 200px;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>13. How does min-width affect flex items?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Flex items don’t shrink below their content size because min-width defaults to auto. This often causes overflow issues. Setting min-width: 0 allows proper shrinking.
+
+Example:
+
+.child {
+  min-width: 0;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>14. What is auto-placement in CSS Grid?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+When grid items are not explicitly positioned, CSS Grid automatically places them based on grid flow. This is useful for dynamic content like card layouts.
+
+Example:
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>15. Difference between align-items, align-content, justify-content?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+align-items aligns individual items within a row or column. align-content aligns the entire set of rows or columns and works only when there are multiple lines.
+
+Example:
+
+.container {
+  align-items: center;
+  align-content: space-between;
+}
+
+justify-content aligns flex items along the main axis, while align-items aligns them along the cross axis. With the default flex-direction: row, justify-content controls horizontal alignment and align-items controls vertical alignment. If flex-direction changes to column, their directions effectively swap.
+
+Difference between justify-content: space-between and space-around?
+space-between puts equal spacing only between flex items, with the first and last items touching the container edges. space-around adds equal space around each item, so the space at the edges is half the space between items.
+Quick memory trick:
+space-between → space BETWEEN items only
+space-around → space AROUND every item</pre>
+      </div>
+    </details>
+    <details>
+      <summary>16. Sticky vs Fixed positioning — real-world use cases ? When do you use sticky?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Fixed elements are always positioned relative to the viewport/screen. Sticky elements behave like relative elements until they reach a scroll threshold, after which they stick within their parent. position based on user&#x27;s scroll position.
+
+Example:
+
+.header {
+  position: sticky;
+  top: 0;
+}
+
+Common Use Cases of sticky
+Sticky navigation bars
+Table headers
+Section headings
+Sidebar menus
+Filters that remain visible while scrolling</pre>
+      </div>
+    </details>
+    <details>
+      <summary>17. How do you create a responsive layout without media queries?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Modern CSS allows responsiveness using flexible units, Grid, Flexbox, minmax(), and clamp() without relying heavily on media queries.
+
+Example:
+
+.card {
+  width: clamp(250px, 50%, 400px);
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>18. What happens when position: absolute has no positioned parent? Difference between relative and
+        absolute.?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+If no positioned ancestor exists, absolutely positioned elements are positioned relative to the viewport, which can lead to unexpected layouts.
+
+Example:
+
+.popup {
+  position: absolute;
+  top: 20px;
+}
+
+position: relative moves an element relative to its original position while keeping it in the normal document flow. element relative to itself. position: absolute removes the element from the normal flow and positioned relative to its closest positioned ancestor (or the viewport/initial containing block if none exists).</pre>
+      </div>
+    </details>
+    <details>
+      <summary>19. Mobile-first vs desktop-first approach? What is Mobile First Design?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Mobile-first design starts with small screens and progressively enhances for larger screens using min-width. It improves performance and scalability.
+
+Example:
+
+.container { padding: 10px; }
+
+@media (min-width: 768px) {
+  .container { padding: 40px; }
+}
+
+Mobile First Design is a web design approach where you design and develop for mobile devices first, then progressively enhance the layout for larger screens like tablets and desktops.
+
+Why use Mobile First?
+Improves the experience for the majority of users on mobile devices.
+Encourages simpler, cleaner, and faster-loading designs.
+Makes responsive design easier to implement.
+Often improves performance and SEO.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>20. Media queries vs Container queries?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Media queries respond to viewport size, while container queries respond to the size of a component’s container, making components reusable across layouts.
+
+Example:
+
+.card {
+  container-type: inline-size;
+}
+
+@container (min-width: 400px) {
+  .title { font-size: 1.5rem; }
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>21. What are CSS Container Queries?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Container queries allow components to adapt based on available space rather than screen size, improving modular and scalable design systems.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>22. Aspect-ratio — why is it useful?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+aspect-ratio preserves space before content loads, preventing layout shift and improving Core Web Vitals.
+
+Example:
+
+img {
+  aspect-ratio: 16 / 9;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>23. How do you handle high-DPI screens?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+High-DPI screens require resolution-independent assets like SVGs or responsive images using srcset.
+
+Example:
+
+html
+&lt;img src=&quot;img.png&quot; srcset=&quot;img@2x.png 2x&quot;&gt;</pre>
+      </div>
+    </details>
+    <details>
+      <summary>24. Clamp() — real examples</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+clamp() allows fluid sizing with minimum and maximum limits, reducing the need for media queries.
+
+Example:
+
+h1 {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>25. CSS logical properties (margin-inline, padding-block)?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Logical properties adapt automatically to text direction, making layouts work for both LTR and RTL languages.
+
+Example:
+
+.box {
+  margin-inline-start: 20px;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>26. How do you handle RTL layouts?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+RTL layouts are handled using logical properties and avoiding hardcoded left/right values.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>27. How does CSS affect rendering performance?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Heavy selectors, large stylesheets, and layout-triggering properties slow down rendering. Clean, scoped CSS improves performance.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>28. What causes reflow vs repaint?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Reflow recalculates layout and is expensive. Repaint only redraws visuals. Animations should avoid reflow.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>29. Why are animations using transform better than top/left?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Transforms don’t trigger reflow and are GPU-accelerated, making animations smoother.
+
+Example:
+
+.box {
+  transform: translateX(100px);
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>30. How do you reduce unused CSS?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Unused CSS increases bundle size and slows rendering. Tools like PurgeCSS and component-level styles help.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>31. Critical CSS — what and why?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Critical CSS includes only the styles required to render above-the-fold content, improving initial load performance.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>32. Difference between will-change and transform: translateZ(0)?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+will-change hints the browser about upcoming changes but should be used sparingly due to memory cost.
+
+Example:
+
+.card {
+  will-change: transform;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>33. Difference between transition and animation?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Transitions occur between two states. Animations run independently with keyframes.
+
+Example:
+
+button {
+  transition: background 0.3s;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>34. How do you pause a CSS animation?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Animations can be paused using animation-play-state, often controlled by hover or JavaScript.
+
+Example:
+
+.box:hover {
+  animation-play-state: paused;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>35. What properties are GPU-accelerated?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+transform and opacity are optimized for GPU rendering and should be used for animations.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>36. How do keyframes work?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Keyframes define intermediate states of an animation over time.
+
+Example:
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>37. How would you create a smooth loading skeleton?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Skeleton loaders improve perceived performance by showing placeholders while content loads.
+
+Example:
+
+.skeleton {
+  background: linear-gradient(90deg, #eee, #f5f5f5, #eee);
+  animation: shimmer 1.5s infinite;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>38. CSS Modules vs BEM vs Tailwind ?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+BEM provides naming structure, CSS Modules provide scoping, and Tailwind offers utility-first speed. Choice depends on project scale.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>39. Pros & cons of Tailwind CSS?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Tailwind speeds development and avoids naming conflicts but makes HTML verbose.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>40. How do you avoid global CSS conflicts?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Use scoped styles, component-based CSS, and minimal global rules.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>41. How do you structure CSS for a large app?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Large apps use component-based styles, shared tokens, and strict conventions.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>42. What are design tokens?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Design tokens centralize design values and ensure consistency across platforms.
+
+Example:
+
+:root {
+  --primary-color: #0057ff;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>43. CSS-in-JS — when would you use it?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+CSS-in-JS provides scoped, dynamic styles but adds runtime overhead.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>44. What is progressive enhancement?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Build a basic experience first and layer advanced features based on browser support.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>45. How do you handle browser inconsistencies?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Handled using Normalize.css, feature detection, and cross-browser testing.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>46. @supports — when would you use it?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Allows applying styles only if the browser supports a feature.
+
+Example:
+
+@supports (display: grid) {
+  .layout { display: grid; }
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>47. Difference between :nth-child() and :nth-of-type()?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+nth-child counts all child nodes, while nth-of-type counts only the specified element type.
+
+Example:
+
+li:nth-child(2) {}
+p:nth-of-type(2) {}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>48. Shadow DOM — how does CSS interact with it?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Shadow DOM encapsulates styles, preventing global CSS leakage unless explicitly exposed.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>49. Why does margin-top not work on inline elements?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Inline elements don’t respect vertical margins. Use inline-block or block instead.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>50. Why is height: 100% not working?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Percentage heights require a parent with an explicit height.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>51. Why does position: sticky fail sometimes?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Common causes include overflow hidden, missing offset, or insufficient parent height.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>52. How do you vertically center content (multiple ways)?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Flexbox and Grid are the most reliable modern solutions.
+
+Example:
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>53. How do you prevent layout shift (CLS)?</summary>
+      <div class='c'>
+        <pre>
+
+Interview explanation:
+
+Reserve space for content, define dimensions, and avoid injecting content above existing layout.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>54. How would you build a theme switcher (dark/light) using CSS?</summary>
+      <div class='c'>
+        <pre>
+
+Interview explanation:
+Theme switching is efficiently handled using CSS variables and a toggled class or attribute.
+
+Example:
+
+:root { --bg: white; }
+[data-theme=&quot;dark&quot;] { --bg: black; }</pre>
+      </div>
+    </details>
+    <details>
+      <summary>55. What does gap do?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+It adds consistent spacing between flex items without using margins.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>56. Why use flex-wrap?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+To allow items to move onto a new line instead of overflowing when there isn&#x27;t enough space.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>57. Difference between CSS Animation and Transition?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+
+| CSS Animation                                  | CSS Transition                                                |
+| ---------------------------------------------- | ------------------------------------------------------------- |
+| Uses @keyframes                                | No @keyframes needed                                          |
+| Can have multiple stages (0%, 50%, 100%)       | Only transitions from one state to another                    |
+| Can run automatically                          | Usually triggered by an event like :hover or a class change   |
+| Can repeat with animation-iteration-count      | Does not repeat automatically                                 |</pre>
+      </div>
+    </details>
+    <details>
+      <summary>58. What is animation-fill-mode?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+It controls whether the element keeps the styles from the start or end of the animation.
+
+none → Default, returns to the original state.
+forwards → Keeps the final state.
+backwards → Applies the starting state before the animation starts.
+both → Applies both behaviors.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>59. What is transform?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+The transform property changes an element&#x27;s position, size, rotation, or shape without changing the document layout.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>60. What does translate() do?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+It moves an element along the X-axis, Y-axis, or both.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>61. What does scale() do?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+It increases or decreases the size of an element.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>62. What does skew() do?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+It tilts an element along the X-axis, Y-axis, or both.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>63. Can multiple transforms be applied together?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+Yes.
+transform: translateX(100px) rotate(45deg) scale(1.2);</pre>
+      </div>
+    </details>
+    <details>
+      <summary>64. What does rotate() do?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+It rotates an element by a specified angle.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>65. What is a CSS Transition?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+A CSS Transition creates a smooth animation between the old and new values of a CSS property when that property changes, usually because of an interaction like :hover, :focus, or a class change.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>66. Difference between Mobile First and Desktop First?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+| Mobile First                         | Desktop First                        |
+| ------------------------------------ | ------------------------------------ |
+| Starts with styles for small screens | Starts with styles for large screens |
+| Uses  min-width  media queries       | Uses  max-width  media queries       |
+| Recommended for modern websites      | Often used for legacy projects       |</pre>
+      </div>
+    </details>
+    <details>
+      <summary>67. How do you create responsive typography?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+Use relative units such as rem, em, vw, or adjust font sizes with media queries.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>68. Difference between relative and absolute?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+| Relative                                | Absolute                                          |
+| --------------------------------------- | ------------------------------------------------- |
+| Remains in the normal document flow     | Removed from the normal document flow             |
+| Moves relative to its original position | Moves relative to the nearest positioned ancestor |
+| Keeps its original space                | Does not keep its original space                  |</pre>
+      </div>
+    </details>
+    <details>
+      <summary>69. Difference between fixed and sticky?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+
+| Fixed                                          | Sticky                                              |
+| ---------------------------------------------- | --------------------------------------------------- |
+| Always fixed to the viewport                   | Becomes fixed only after reaching a scroll position |
+| Doesn&#x27;t depend on scrolling within a container | Depends on scrolling and needs `top`, `left`, etc.  |</pre>
+      </div>
+    </details>
+    <details>
+      <summary>70. Why is position: relative often used on a parent?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+Because it creates the reference point for child elements with position: absolute.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>71. Specificity Priority (Highest → Lowest)</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+
+!important
+    ↓
+Inline CSS
+    ↓
+ID Selector
+    ↓
+Class / Attribute / Pseudo-class
+    ↓
+Element Selector
+    ↓
+Universal Selector (*)</pre>
+      </div>
+    </details>
+    <details>
+      <summary>72. What does box-sizing: border-box do?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+box-sizing: border-box makes the declared width and height include the content, padding, and border. It prevents elements from becoming larger than the specified size.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>73. What is the default value of box-sizing?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+box-sizing: content-box;</pre>
+      </div>
+    </details>
+    <details>
+      <summary>74. Difference between px and %?</summary>
+      <div class='c'>
+        <pre>Interview explanation:
+px → fixed size.
+% → relative to parent size.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>75. Build a 3-column responsive layout</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Example 1 :
+<code>
+&lt;div class="layout"&gt;
+  &lt;div&gt;Column 1&lt;/div&gt;
+  &lt;div&gt;Column 2&lt;/div&gt;
+  &lt;div&gt;Column 3&lt;/div&gt;
+&lt;/div&gt;
+</code>
+.layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+Example 2 :
+
+.layout {
+  display: flex;
+  gap: 1rem;
+}
+
+.col {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>76. Create a sticky header</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Example 1:
+<code>
+&lt;header class="header"&gt;Sticky Header&lt;/header&gt;
+&lt;main class="content"&gt;Page content&lt;/main&gt;
+</code>
+.header {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+When you scroll, other page content may move behind or overlap the header.
+
+z-index: 1000 ensures:
+Header (z-index:1000)
+---------------------
+Content (z-index:auto)
+---------------------
+Background
+
+The header stays visible above everything.</pre>
+      </div>
+    </details>
+    <details>
+      <summary>77. Center a modal vertically & horizontally</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Example 1:
+<code>
+&lt;div class="overlay"&gt;
+  &lt;div class="modal"&gt;Modal content&lt;/div&gt;
+&lt;/div&gt;
+</code>
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+}</pre>
+      </div>
+    </details>
+    <details>
+      <summary>78. Create a responsive card grid</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Example 1:
+<code>
+&lt;div class="card-grid"&gt;
+  &lt;div class="card"&gt;Card&lt;/div&gt;
+  &lt;div class="card"&gt;Card&lt;/div&gt;
+  &lt;div class="card"&gt;Card&lt;/div&gt;
+&lt;/div&gt;
+</code>
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  background: #f3f3f3;
+  border-radius: 8px;
+}
+
+Example 2:
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1 1 250px;
+  background: #f3f3f3;
+  padding: 1rem;
+  border-radius: 8px;
+}
+</pre>
+      </div>
+    </details>
+    <details>
+      <summary>79. Center a div</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+
+Example 1:
+
+.container {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 200px;
+    height: 100px;
+    background-color:black;
+}
+
+Example 2:
+
+.container {
+    position: relative;
+	  background-color:black;
+	  width:500px;
+	  height:500px;
+}
+.box {
+    position: absolute;
+	  background-color:white;
+	  width:100px;
+    height:100px;
+	  top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+Example 3:
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	  background-color:black;
+	  width:500px;
+	  height:500px;
+}
+.box {
+	  background-color:white;
+	  width:100px;
+    height:100px;
+}
+</pre>
+      </div>
+    </details>
+    <details>
+      <summary>80. Create a responsive card grid</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+Example 1:
+<code>
+&lt;div class="card-grid"&gt;
+  &lt;div class="card"&gt;Card&lt;/div&gt;
+  &lt;div class="card"&gt;Card&lt;/div&gt;
+  &lt;div class="card"&gt;Card&lt;/div&gt;
+&lt;/div&gt;
+</code>
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  background: #f3f3f3;
+  border-radius: 8px;
+}
+
+Example 2:
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1 1 250px;
+  background: #f3f3f3;
+  padding: 1rem;
+  border-radius: 8px;
+}
+</pre>
+      </div>
+    </details>
+    <details>
+      <summary>81. What are pseudo-classes vs pseudo-elements?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+
+| Pseudo-Class                               | Pseudo-Element              |
+| ------------------------------------------ | --------------------------- |
+| Selects an existing element based on state | Styles a part of an element |
+| Uses single colon :                        | Uses double colon ::        |
+| Does not create new content                | Can create virtual content  |
+| Example: :hover                            | Example: ::before           |
+| Example: :nth-child()                      | Example: ::first-letter     |
+
+Pseudo-classes are used to style an element based on its state or position, such as :hover, :focus, and :nth-child(). Pseudo-elements are used to style a specific part of an element or insert virtual content, such as ::before, ::after, and ::first-letter.
+
+Memory Trick
+Pseudo-class = Condition
+Examples:
+Hover?
+Focused?
+First child?
+
+Pseudo-element = Part
+Examples:
+Before text
+After text
+First letter
+First line
+        </pre>
+      </div>
+    </details>
+    <details>
+      <summary>82. Difference between :is(), :where(), and :not()?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+
+:is() = matches any of the provided selectors and uses the highest specificity among them.
+:where() = matches any of the provided selectors but always has zero specificity.
+:not() = matches everything except the provided selector(s) and uses the highest specificity among them.
+        </pre>
+      </div>
+    </details>
+    <details>
+      <summary>83. Difference between ::before and ::after?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+
+::before and ::after are CSS pseudo-elements used to insert generated content before or after an element's actual content.
+::before inserts content before the element's content, while ::after inserts content after the element's content.
+        </pre>
+      </div>
+    </details>
+    <details>
+      <summary>84. Difference between flex: 1 and flex-grow: 1?Why do we use flex: 1 for equal-width columns instead of flex-grow: 1?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+
+flex-grow: 1 only controls how much a flex item grows and keeps the item's base size as auto. flex: 1 is shorthand for flex-grow: 1, flex-shrink: 1, and flex-basis: 0%, so it makes flex items share available space equally.
+flex: 1 sets flex-basis: 0%, making all items start from the same base size, so the remaining space is divided equally. flex-grow: 1 considers the content size first, so items may not have equal widths.
+        </pre>
+      </div>
+    </details>
+    <details>
+      <summary>85. Why does flex item overflow happen? What does flex-direction: column change?</summary>
+      <div class='c'>
+        <pre>
+Interview explanation:
+
+Flex item overflow usually happens because flex items have min-width: auto by default, which prevents them from shrinking below their content size. Setting min-width: 0 on the flex item allows it to shrink and prevents overflow.
+flex-direction: column changes the main axis of a flex container from horizontal to vertical. Flex items are arranged top-to-bottom instead of left-to-right. As a result, justify-content controls vertical alignment and align-items controls horizontal alignment.
+        </pre>
+      </div>
+    </details>
+    <details>
+      <summary>86. Debugging</summary>
+      <div class='c'>
+        <pre>
+| Problem                      | Most common reason                     | Fix                                       |
+| ---------------------------- | -------------------------------------- | ----------------------------------------- |
+| Flex item not shrinking      | min-width:auto                         | min-width:0                               |
+| z-index not working          | Stacking context                       | Check parent z-index values/positioning   |
+| Overflow hidden cuts content | Clipping boundary                      | Use overflow: visible                     |
+| Sticky not working           | Missing top / wrong scroll container   | Add offset, check overflow                |
+| Margin collapsing            | Vertical block margins                 | Use flex/grid/padding                     |
+| Absolute positioned wrong    | No positioned parent                   | Add position: relative                    |
+
+1. Flex items don't shrink because their default min-width: auto preserves the minimum content size. Setting min-width: 0 allows the flex item to shrink properly.
+2. z-index works only within stacking contexts. If it is not working, check positioning, stacking contexts, and parent z-index values.
+3. overflow: hidden creates a clipping boundary. Any child content that extends outside the parent's box will be cut off.
+4. position: sticky needs a scroll container and an offset like top: 0. It can fail when a parent creates a different scrolling context using overflow.
+5. Vertical margins between block elements can collapse into a single margin. The larger margin wins. Flex and grid containers prevent margin collapsing.
+6. An absolute element is positioned relative to its nearest positioned ancestor. If none exists, it uses the initial containing block (usually the viewport).
+
+        </pre>
+      </div>
+    </details>
+  </div>
+  <script>
+    s.oninput = e => {
+      let v = e.target.value.toLowerCase();
+      document.querySelectorAll('details').forEach(d => {
+        d.style.display = d.innerText.toLowerCase().includes(v) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+:where(.btn-primary, .btn-secondary) {
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: blue;
+}
+
+.btn-secondary {
+    background-color: gray;
+    border-radius: 15px;             
+    /* Even though :where() set the border-radius to 5px, the later border-radius rule changes it to 15px because :where() has zero specificity. */
+}
+
+.btn-danger {
+    background-color: red;
+}

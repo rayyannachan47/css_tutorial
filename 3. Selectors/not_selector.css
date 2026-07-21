@@ -1,0 +1,12 @@
+/* Example 1 */
+
+p:not(.special,.description) {
+    color: green;
+    font-size: 20px;
+}
+
+/* Example 2 */
+
+input:not(:disabled) {
+    border: 2px solid blue;
+}
