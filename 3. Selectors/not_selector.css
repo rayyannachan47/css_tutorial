@@ -10,3 +10,15 @@ p:not(.special,.description) {
 input:not(:disabled) {
     border: 2px solid blue;
 }
+
+/* Example 3 */
+
+/* main > *:not(:last-child) {
+    color:white;
+	background-color:red;
+} */
+
+main >:not(h2,p){  /* main > :not(h2, p) → checks direct children inside main */
+	color:white;
+	background-color:red;
+}

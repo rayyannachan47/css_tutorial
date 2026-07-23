@@ -256,7 +256,7 @@ Example:
       <div class='c'>
         <pre>
 Interview explanation:
-align-items aligns individual items within a row or column. align-content aligns the entire set of rows or columns and works only when there are multiple lines.
+align-items aligns the flex items along the cross axis (vertical axis when flex-direction: row). align-content works only when there are multiple lines. If flex-wrap: wrap isn't enabled, there is only one row, or the container has no extra space on the cross axis, align-content won't have any visible effect
 
 Example:
 
@@ -1248,6 +1248,20 @@ flex-direction: column changes the main axis of a flex container from horizontal
 4. position: sticky needs a scroll container and an offset like top: 0. It can fail when a parent creates a different scrolling context using overflow.
 5. Vertical margins between block elements can collapse into a single margin. The larger margin wins. Flex and grid containers prevent margin collapsing.
 6. An absolute element is positioned relative to its nearest positioned ancestor. If none exists, it uses the initial containing block (usually the viewport).
+
+        </pre>
+      </div>
+    </details>
+    <details>
+      <summary>87. Difference between block and inline elements?</summary>
+      <div class='c'>
+        <pre>
+Feature	                                       Block Elements	                            Inline Elements
+Start on new line	            ✅ Yes	                                  ❌ No
+Take full available width	    ✅ Yes (by default)	                          ❌ Only take required width
+Can set width/height	            ✅ Yes	                                  ⚠️ Usually no (depends on element/CSS)
+Can contain other elements	    ✅ Can contain block and inline elements	  ✅ Usually contain text and inline elements
+Default display	                    display: block	                          display: inline
 
         </pre>
       </div>

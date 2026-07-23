@@ -35,6 +35,7 @@ body{
     height: 200px;
     display: flex;
     flex-direction: row; 
+    flex-wrap: wrap;
     align-content: space-around;
 }
 
@@ -44,12 +45,13 @@ body{
     height: 200px;
     display: flex;
     flex-direction: row; 
+    /* flex-wrap: wrap; */
     align-content: stretch; /* By Default */
 }
 
 div{
     border: 2px solid black;
-    width: 100px;
+    width: 150px;
     height: 100px;
     display: inline-block;
 }

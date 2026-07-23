@@ -2,14 +2,24 @@
     display: flex;
 }
 
-.one{
+.box{
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+#one{
+    background-color:orange;
     order:3;
 }
 
-.two{
+#two{
+    background-color:green;
     order:1;
 }
 
-.three{
+#three{
+    background-color:blue;
     order:2;
 }

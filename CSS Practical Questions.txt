@@ -1,0 +1,419 @@
+1. Introduction
+
+##Easy
+
+1. Change the background color of the page.
+2. Change the text color of all paragraphs.
+3. Link an external CSS file.
+4. Use internal CSS.
+5. Use inline CSS.
+
+##Medium
+
+6. Create a webpage using all three CSS methods and identify which one takes priority.
+7. Style headings differently using CSS.
+
+2. Color
+
+##Background Color
+
+1. Create three boxes with different background colors.
+2. Give the page a dark background and white text.
+3. Alternate row colors in a table.
+
+##Color Property
+
+4. Make all headings blue.
+5. Style links with different colors.
+6. Use different colors for success, warning and error messages.
+
+##RGB
+
+7. Create five shades of blue using RGB.
+8. Create a sunset using RGB colors.
+
+##HEX
+
+9. Recreate the Google logo colors using HEX.
+10. Design a simple card using only HEX colors.
+
+##Alpha Channel
+
+11. Create a transparent overlay on an image.
+12. Create overlapping boxes with transparency.
+
+3. Selectors
+
+##Element Selector
+
+1. Style all paragraphs.
+2. Style all buttons.
+
+##Class Selector
+
+3. Create three buttons with the same class.
+4. Style two cards with one class.
+
+##ID Selector
+
+5. Highlight one paragraph.
+6. Style a login button differently.
+
+##Universal Selector
+
+7. Remove default margins and padding.
+8. Apply box-sizing to all elements.
+
+##:not()
+
+9. Style all paragraphs except one.
+10. Style all buttons except disabled ones.
+
+##:is()
+
+11. Give h1, h2 and h3 the same color using :is().
+12. Style all form controls using :is().
+
+##:where()
+
+13. Apply zero margin using :where().
+14. Compare specificity of :where() and normal selectors.
+
+4. Practice Sets
+
+##Project 1
+
+Create a simple profile card.
+
+##Project 2
+
+Create a restaurant menu.
+
+##Project 3
+
+Create a product card.
+
+##Project 4
+
+Create a login page.
+
+##Project 5
+
+Create a pricing card.
+
+5. Text
+
+##Font Family
+
+1. Use three different font families.
+2. Apply serif for headings and sans-serif for body.
+
+##Font Size
+
+3. Create heading hierarchy.
+4. Increase paragraph font size.
+
+##Font Weight
+
+5. Create bold, normal and light text.
+
+##Line Height
+
+6. Make a long paragraph readable.
+
+##Text Align
+
+7. Center a heading.
+8. Justify an article.
+
+##Text Decoration
+
+9. Remove underline from links.
+10. Strike completed tasks.
+
+##Text Transform
+
+11. Make headings uppercase.
+12. Capitalize names.
+
+6. Units
+
+##Absolute Units
+
+1. Create a box of 300px width.
+2. Make a 100px circle.
+
+##Relative Units
+
+3. Use rem for font size.
+4. Use em for button padding.
+5. Create a responsive width using %.
+6. Use vw and vh for hero section.
+
+7. Box Model
+
+##Width
+
+1. Create three boxes of different widths.
+
+##Height
+
+2. Create equal-height cards.
+
+##Padding
+
+3. Add padding inside a card.
+4. Create a button with padding.
+
+##Margin
+
+5. Center a div.
+6. Add spacing between cards.
+
+##Border
+
+7. Create dashed, dotted and double borders.
+8. Create a circular image using border-radius.
+
+##Mixed Practice
+
+9. Design a profile card using complete box model.
+10. Create a navigation bar.
+
+8. Display
+
+##Block
+
+1. Convert span into block.
+
+##Inline
+
+2. Convert div into inline.
+
+##Inline-block
+
+3. Create three boxes in one row.
+
+##None
+
+4. Hide an element.
+
+##Visibility
+
+5. Compare display:none and visibility:hidden.
+
+##Mixed
+
+6. Create navigation links.
+7. Build a horizontal menu.
+
+9. Position
+
+##Relative
+
+1. Move a box 30px down.
+
+##Absolute
+
+2. Place a badge on a card.
+3. Place text over an image.
+
+##Fixed
+
+4. Create a fixed navbar.
+5. Create a back-to-top button.
+
+##Sticky
+
+6. Sticky header.
+7. Sticky sidebar.
+
+##Z-index
+
+8. Overlap three boxes.
+9. Create a modal.
+
+##Mixed
+
+10. Build a notification badge.
+
+10. Background
+
+1. Add a background image.
+2. Prevent image repeat.
+3. Center the image.
+4. Cover entire page.
+5. Create hero section.
+6. Add overlay using rgba().
+7. Create banner with background image.
+
+11. Flexbox
+
+##Basics
+
+1. Center one box.
+2. Center multiple boxes.
+
+##justify-content
+
+3. Space items evenly.
+4. Create navbar.
+
+##align-items
+
+5. Vertically center items.
+
+##gap
+
+6. Create card layout.
+
+##flex-wrap
+
+7. Responsive gallery.
+
+##order
+
+8. Rearrange boxes.
+
+##flex-grow
+
+9. One card bigger than others.
+
+##flex-shrink
+
+10. Prevent logo shrinking.
+
+##align-self
+
+11. Move one item separately.
+
+##align-content
+
+12. Multi-row alignment.
+
+##flex-flow
+
+13. Use shorthand.
+
+##Projects
+
+14. Navigation bar.
+15. Pricing cards.
+16. Dashboard layout.
+17. Product gallery.
+18. Footer.
+19. Responsive photo gallery.
+20. Holy Grail Layout.
+
+12. Media Queries
+
+1. Change background on mobile.
+2. Hide sidebar on small screens.
+3. Resize fonts.
+4. Create responsive cards.
+5. Responsive navbar.
+6. Responsive gallery.
+7. Tablet layout.
+8. Mobile-first page.
+9. Desktop-first page.
+10. Responsive landing page.
+
+13. Pseudo Classes
+
+1. Change button on hover.
+2. Change input on focus.
+3. Style visited links.
+4. Active button effect.
+5. Style first child.
+6. Style last child.
+7. Style nth-child(even).
+8. Zebra table.
+9. Hover card effect.
+10. Interactive form.
+
+14. Transitions
+
+1. Smooth button hover.
+2. Expand card on hover.
+3. Rotate icon.
+4. Image zoom.
+5. Animated underline.
+6. Fade in box.
+7. Change background smoothly.
+8. Navigation hover animation.
+
+15. Transform
+
+#Rotate
+
+1. Rotate image 45°.
+2. Rotate icon on hover.
+
+#Scale
+
+3. Enlarge button.
+4. Zoom image.
+
+#Translate
+
+5. Move box.
+6. Slide menu.
+
+#Skew
+
+7. Skew card.
+8. Create parallelogram button.
+
+#Mixed
+
+9. Hover card with scale + rotate.
+10. Animated gallery.
+
+16. Animations
+
+1. Bouncing ball.
+2. Loading spinner.
+3. Typing effect.
+4. Blinking cursor.
+5. Rotating square.
+6. Pulsing button.
+7. Progress bar.
+8. Moving cloud.
+9. Color changing box.
+10. Infinite loading dots.
+
+17. CSS Variables
+
+1. Create primary and secondary colors.
+2. Theme using variables.
+3. Change button colors using variables.
+4. Create dark mode variables.
+5. Card component using variables.
+6. Use fallback values.
+7. Change entire website by editing only variables.
+8. Reuse spacing variables.
+9. Reuse border-radius variables.
+10. Create a mini design system.
+
+Final Practice Projects (Highly Recommended)
+
+1. Responsive Login Page
+2. Personal Portfolio Homepage
+3. Product Card
+4. Pricing Table
+5. Restaurant Landing Page
+6. Netflix Hero Section
+7. Amazon Product Card
+8. YouTube Video Card
+9. Weather App UI
+10. Dashboard Layout
+11. Responsive Navigation Bar
+12. Photo Gallery
+13. Blog Page
+14. Admin Panel Layout
+15. E-commerce Homepage
+16. CSS Chess Board
+17. Calculator UI
+18. Music Player UI
+19. Instagram Profile Page
+20. LinkedIn Profile Card

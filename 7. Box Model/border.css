@@ -34,3 +34,21 @@
   width: 200px;
   height: 200px;
 }
+
+#div7 {
+  border-top: 2px solid red;
+  border-right: 2px dashed rgb(92, 224, 27);
+  border-left: 2px dotted rgb(78, 28, 246);
+  border-bottom: 2px double rgb(236, 202, 10);
+}
+
+#div8 {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 50px;
+  border-style: dashed;
+  border-color: rgb(163, 248, 17);
+  width: 300px;
+  height: 300px;
+}
